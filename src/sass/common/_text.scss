@@ -1,0 +1,40 @@
+.text {
+    color: var(--white, #ffffff);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 22.4px;
+    &_big {
+        font-size: 24px;
+        line-height: 33.6px;
+        letter-spacing: 0.5px;
+    }
+    &_small {
+        font-size: 12px;
+        line-height: 19.2px;
+        letter-spacing: 0.7px;
+    }
+    // &_fw500 {
+    //     font-weight: 500;
+    // }
+    &_center {
+        text-align: center;
+    }
+    &_mt5 {
+        margin-top: 5px;
+    }
+    &_mt10 {
+        margin-top: 10px;
+    }
+    &_mt15 {
+        margin-top: 15px;
+    }
+    &_mt20 {
+        margin-top: 20px;
+    }
+    &_mt25 {
+        margin-top: 25px;
+    }
+    &_lh25 {
+        line-height: 25.6px;
+    }
+}

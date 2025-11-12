@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@100..900&family=Unbounded:wght@200..900&display=swap');
+
+// @import 'fonts/fonts';
+
+@import 'base/variables';
+
+
+* {
+    box-sizing: border-box;
+    font-family: "Onest", sans-serif;
+    margin: 0;
+    padding: 0;
+    ul li {
+        list-style-type: none;
+    }
+    ol li {
+        list-style-type: none;
+    }
+}
+
+body {
+    background: #09101E;
+    overflow-x: hidden;
+}
+html {
+    overflow-x: hidden;
+}
+.container {
+    max-width: 1452px;
+    margin: 0 auto;
+    padding: 0 10px;
+	position: relative;
+}
+
+@import 'common/title';
+@import 'common/text';
+@import 'common/button';
+
+@import 'blocks/header';
+@import 'blocks/menu';
+@import 'blocks/promo';
+@import 'blocks/howtoplay';
+@import 'blocks/reviews';
+@import 'blocks/slider';
+@import 'blocks/choose';
+@import 'blocks/faq';
+
+@import 'blocks/media';

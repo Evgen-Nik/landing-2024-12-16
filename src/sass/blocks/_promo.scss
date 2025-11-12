@@ -1,0 +1,53 @@
+.promo {
+    position: relative;
+    margin-bottom: 139px;
+    &__wrapper {
+        display: flex;
+    }
+    &__titles {
+        margin-top: 118px;
+        max-width: 674px;
+    }
+    &__txt {
+        font-size: 18px;
+        color: var(--white, #ffffff);
+        margin-bottom: 25px;
+        letter-spacing: 0.4px;
+    }
+    &__get {
+        max-width: 379px;
+    }
+    &__img {
+        position: absolute;
+        z-index: -1;
+        right: -100px;
+        top: -110px;
+        // width: 800px;
+    }
+    &__buttons {
+        margin-top: 45px;
+        display: flex;
+    }
+    &__dot {
+        position: absolute;
+        z-index: -1;
+        &_1 {
+            top: 46px;
+            left: -42px;
+        }
+        &_2 {
+            bottom: -92px;
+            right: -30px;
+        }
+    }
+    &__money {
+        position: absolute;
+        z-index: -1;
+        &_banknote {
+            left: -164px;
+            top: 156px;
+            rotate: 61deg;
+            width: 140px;
+        }
+    }
+}

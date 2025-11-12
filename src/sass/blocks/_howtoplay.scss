@@ -1,0 +1,57 @@
+.howtoplay {
+    position: relative;
+    padding-top: 50px;
+    &__grid {
+        margin-top: 42px;
+        display: grid;
+        gap: 20px;
+        grid-template: repeat(2, 250px) / repeat(auto-fill, minmax(550px, 1fr));
+        grid-auto-rows: 250px;
+    }
+    &__item {
+        position: relative;
+        border-radius: 30px;
+        &_1 {
+            background: url('../img/how1.png') center (center / cover) no-repeat;
+        }
+        &_2 {
+            background: url('../img/how2.png') center (center / cover) no-repeat;
+        }
+        &_3 {
+            background: url('../img/how3.png') center (center / cover) no-repeat;
+        }
+        &_4 {
+            background: url('../img/how4.png') center (center / cover) no-repeat;
+        }
+    }
+    &__wrapper {
+        padding: 35px 100px 35px 30px;
+        padding-bottom: 0;
+    }
+    &__dot {
+        position: absolute;
+        z-index: -1;
+        &_1 {
+            bottom: 86px;
+            left: -58px;
+        }
+        &_2 {
+            bottom: 115px;
+            right: -50px;
+        }
+        &_3 {
+            right: -61px;
+            top: 93px;
+        }
+    }
+    &__money {
+        position: absolute;
+        z-index: -1;
+        &_banknote {
+            left: -127px;
+            top: 313px;
+            rotate: -91deg;
+            width: 170px;
+        }
+    }
+}

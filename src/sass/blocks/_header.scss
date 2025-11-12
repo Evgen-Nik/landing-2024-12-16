@@ -1,0 +1,25 @@
+.header {
+    margin-top: 50px;
+    &__wrapper {
+        background: var(--grey, #1D2635);
+        height: 60px;
+        padding: 0 20px;
+        border-radius: 10px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    &__logo {
+        width: 120px;
+    }
+    &__right {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+    }
+}
+
+.logo {
+    max-width: 100%;
+}

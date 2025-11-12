@@ -1,0 +1,59 @@
+.reviews {
+    position: relative;
+    margin-top: 150px;
+    &__wrapper {
+        height: 250px;
+        width: calc(100% + 25px);
+        margin-top: 18px;
+        margin-left: -25px;
+        padding: 15px;
+        border-radius: 30px;
+        display: flex;
+        justify-content: end;
+        position: relative;
+        overflow: hidden;
+        &:after {
+            position: absolute;
+            content: '';
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('../img/reviews_stars.png') center center / cover no-repeat;
+            // background-size: 58% 100%;
+            border-radius: 30px;
+            z-index: -1;
+        }
+        &:before {
+            position: absolute;
+            content: '';
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(24, 33, 47, 1);
+            border-radius: 30px;
+            z-index: -2;
+        }
+    }
+    &__dot {
+        position: absolute;
+        z-index: -1;
+        &_1 {
+            top: -7px;
+            right:12px;
+        }
+        &_2 {
+            bottom: 50px;
+            left: -65px;
+        }
+    }
+    &__money {
+        position: absolute;
+        z-index: -1;
+        &_coin {
+            right: 67px;
+            bottom: -33px;
+        }
+    }
+}
